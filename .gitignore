@@ -1,0 +1,30 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Streamlit Cache
+.streamlit/
+
+# Environment Variables
+.env
+
+# VS Code Settings
+.vscode/
+
+# Generated Data Files
+data/raw/*.csv
+data/processed/*.csv
+
+# Generated Outputs
+outputs/reports/*.txt
+outputs/backtest/*.csv
